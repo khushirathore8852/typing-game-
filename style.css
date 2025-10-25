@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 50px;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#wordDisplay {
+    margin: 20px 0;
+    font-size: 24px;
+    min-height: 40px;
+}
+
+.word {
+    padding: 5px;
+    margin-right: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.correct {
+    color: green;
+}
+
+.incorrect {
+    color: red;
+}
+
+#wordInput {
+    padding: 10px;
+    font-size: 18px;
+    width: 300px;
+    margin-top: 20px;
+}
